@@ -22,7 +22,7 @@ require (
 	github.com/yuin/goldmark-meta/v2 v2.0.3
 	github.com/yuin/goldmark/v2 v2.1.16
 	go.uber.org/zap v1.28.0
-	mvdan.cc/xurls/v2 v2.6.0
+	mvdan.cc/xurls/v2 v2.7.0
 	sigs.k8s.io/controller-runtime v0.25.3
 )
 
